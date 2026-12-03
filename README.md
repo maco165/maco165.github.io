@@ -2,36 +2,41 @@
 
 https://maco165.github.io/
 
-東京を拠点に開発をしています。Webアプリや、為替データを扱う自動化ツールなどを個人で作っています。
+都内の SIer に勤めるエンジニア。個人では AI を活用した開発をしています。
 
 ## Works
 
 個人開発したアプリやツールです。ソースコードは GitHub で公開しています。
 
 - **英単語道場**
-  - 4択クイズで1000語を繰り返し学べる英単語学習Webアプリ。
+  - ブラウザで遊べる英単語クイズ
   - 技術: React / Vite
   - 公開: https://maco165.github.io/english-vocab-app/
   - ソース: https://github.com/maco165/english-vocab-app
 - **Forex Alert Bot for Discord**
-  - 為替レート (USDJPY / EURJPY / GBPJPY) の市場クローズ時のレポートと急変動を Discord に通知する Bot。
+  - 為替レート (USDJPY / EURJPY / GBPJPY) の市場クローズ時のレポートと急変動を Discord に通知する
   - 技術: Python / discord.py / OANDA API
   - リポジトリ: https://github.com/maco165/ForexAlertBot-discord.py
 - **anime-guide**
-  - アニメ作品の世界観を図で解説する、非公式のガイド。AI (Claude) がまとめ、誤りは Issue や Pull Request で直せる。
+  - 図とグラフで、アニメ作品の世界観を解説する
   - 技術: Markdown / SVG / Claude
   - 公開: https://maco165.github.io/anime-guide/
   - ソース: https://github.com/maco165/anime-guide
 - **Rust Analysis**
-  - ゲーム Rust の公式の変更点を日本語でまとめ、全アイテムの値を表にした、非公式のサイト。
+  - ゲーム Rust のパッチノートを日本語で整理し、アイテムのデータを添える
   - 技術: Python / HTML / CSS / Claude
   - 公開: https://maco165.github.io/rust-patch-notes/
   - ページ: https://github.com/maco165/rust-patch-notes (生成したページだけ。作る仕組みとデータは非公開)
 - **クラネイ** (kcna-dojo)
-  - Kubernetes の入門資格 KCNA-JP の非公式の学習サイト。コマンドや YAML の穴埋め・4 択を週ごとのレッスンで解き、間違えた問題の復習・60 問の模擬試験・用語集もある。進捗はブラウザに残る。
+  - Kubernetes の入門資格 KCNA-JP を、穴埋めと 4 択・模擬試験・用語集で学ぶ
   - 技術: React / Vite / Astryx
   - 公開: https://maco165.github.io/kcna-dojo/
   - ソース: https://github.com/maco165/kcna-dojo
+- **gantlo**
+  - API と HTTP の基礎を、curl や HTTP の穴埋め・並べ替えの問題で学ぶ
+  - 技術: React / Vite / Astryx
+  - 公開: https://maco165.github.io/gantlo/
+  - ソース: https://github.com/maco165/gantlo
 
 ## Contact
 
