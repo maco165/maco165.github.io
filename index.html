@@ -21,6 +21,7 @@
   <link href="css/style.css" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <script src="js/trade.js" defer></script>
+  <script src="js/guide.js" defer></script>
 </head>
 
 <body>
@@ -32,9 +33,11 @@
         <span>maco165</span>
       </a>
       <div class="nav-links">
+        <a class="nav-link" href="#top">HOME</a>
+        <a class="nav-link" href="#trade">SFOI</a>
         <a class="nav-link" href="#works">WORKS</a>
         <a class="nav-link" href="#contact">CONTACT</a>
-        <a class="nav-link nav-button" href="https://github.com/maco165" target="_blank" rel="noopener">
+        <a class="nav-link nav-button" href="https://github.com/maco165" target="_blank" rel="noopener" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
           <span>GitHub</span>
         </a>
@@ -106,11 +109,11 @@ qiita:   @maco165
     </section>
     <!-- /Hero -->
 
-    <!-- AI Trade -->
+    <!-- Sfoi -->
     <section class="section trade" id="trade">
       <div class="container">
         <div class="section-head">
-          <p class="section-label">00 — AI TRADE</p>
+          <p class="section-label">00 — SFOI</p>
         </div>
 
         <div class="trade-demo" aria-hidden="true">
@@ -173,7 +176,7 @@ qiita:   @maco165
         </section>
       </div>
     </section>
-    <!-- /AI Trade -->
+    <!-- /Sfoi -->
 
     <!-- Works -->
     <section class="section works" id="works">
@@ -357,6 +360,17 @@ qiita:   @maco165
     <!-- /Contact -->
 
   </main>
+
+  <!-- Section guide -->
+  <nav class="guide" aria-label="このページの節">
+    <ol class="guide-list">
+      <li class="guide-item"><a class="guide-link" href="#top" data-guide=".hero"><span class="guide-dot" aria-hidden="true"></span><span class="guide-label">HOME</span></a></li>
+      <li class="guide-item"><a class="guide-link" href="#trade" data-guide="#trade"><span class="guide-dot" aria-hidden="true"></span><span class="guide-label">SFOI</span></a></li>
+      <li class="guide-item"><a class="guide-link" href="#works" data-guide="#works"><span class="guide-dot" aria-hidden="true"></span><span class="guide-label">WORKS</span></a></li>
+      <li class="guide-item"><a class="guide-link" href="#contact" data-guide="#contact"><span class="guide-dot" aria-hidden="true"></span><span class="guide-label">CONTACT</span></a></li>
+    </ol>
+  </nav>
+  <!-- /Section guide -->
 
   <!-- Footer -->
   <footer class="footer">

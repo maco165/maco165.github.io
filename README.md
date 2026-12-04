@@ -49,9 +49,11 @@ https://maco165.github.io/
 ## このリポジトリについて
 
 - GitHub Pages で配信する静的サイト
-- 中身は `index.html`、`css/style.css`、`js/trade.js`、`images/` の画像 (`favicon.svg`・`og.png`・`sfoi.jpg`・スタンプの `sticker-*.webp`)。ビルド工程なし
-- AI TRADE の下に、ハムスター Sfoi Æ A-12 の紹介カード (写真・名前の由来・自作の LINE スタンプ 2 枚とそのリンク) がある。写真は GitHub のアイコンと同じもの
-- JavaScript は `js/trade.js` だけ。AI TRADE のセクションで、ハムスターがデモの相場を売買するアニメーションを動かす。数字はページ内の乱数で、実際の相場や取引とはつながっていない
+- 中身は `index.html`、`css/style.css`、`js/trade.js`、`js/guide.js`、`images/` の画像 (`favicon.svg`・`og.png`・`sfoi.jpg`・スタンプの `sticker-*.webp`)。ビルド工程なし
+- SFOI (旧 AI TRADE) のセクションの下に、ハムスター Sfoi Æ A-12 の紹介カード (写真・名前の由来・自作の LINE スタンプ 2 枚とそのリンク) がある。写真は GitHub のアイコンと同じもの
+- JavaScript は 2 つ
+  - `js/trade.js`: SFOI のセクションで、ハムスターがデモの相場を売買するアニメーションを動かす。数字はページ内の乱数で、実際の相場や取引とはつながっていない
+  - `js/guide.js`: 右側の節のガイド (HOME / SFOI / WORKS / CONTACT の縦のドット)。今いる節のドットを光らせ、そこまでの線を埋める。幅 1280px 以上でだけ出す (狭い画面ではヘッダーのメニューで足りるため)。1440px 以上では今の節の名前を常に出す
 - フォントは Google Fonts (JetBrains Mono / Space Grotesk / Noto Sans JP)
 - アイコンはインライン SVG
 
