@@ -1223,3 +1223,136 @@ main {
     text-align: center;
   }
 }
+
+/*--------------------------------
+ Section guide (right side)
+---------------------------------*/
+.guide {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  z-index: 9;
+  transform: translateY(-50%);
+  padding: 10px 6px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: rgba(15, 19, 27, 0.85);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-item {
+  position: relative;
+}
+
+/* the line from the dot above to this one; filled once the section has been reached */
+.guide-item + .guide-item::before {
+  content: "";
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  width: 2px;
+  height: 44px;
+  margin-left: -1px;
+  background: var(--line-2);
+  transition: background 0.2s ease;
+}
+
+.guide-item.is-passed + .guide-item.is-passed::before {
+  background: var(--accent);
+}
+
+.guide-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.guide-dot {
+  position: relative;
+  z-index: 1;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--line-2);
+  border-radius: 50%;
+  background: var(--surface);
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.is-passed .guide-dot {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.guide-link[aria-current] .guide-dot {
+  transform: scale(1.4);
+  border-color: var(--accent);
+  background: var(--bg);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.guide-link:hover .guide-dot {
+  border-color: var(--accent);
+}
+
+.guide-label {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 14px);
+  padding: 4px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(4px, -50%);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.guide-link:hover .guide-label,
+.guide-link:focus-visible .guide-label {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+/* with room beside the content (the margin beside the 1120px column is 160px at 1440px), the current section's name stays shown */
+@media (min-width: 1440px) {
+  .guide-link[aria-current] .guide-label {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-item::before,
+  .guide-dot,
+  .guide-label {
+    transition: none;
+  }
+}
+
+/* narrower than this, the guide would sit on the content's right edge */
+@media (max-width: 1279px) {
+  .guide {
+    display: none;
+  }
+}
