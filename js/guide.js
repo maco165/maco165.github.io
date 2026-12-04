@@ -7,6 +7,33 @@
   const targets = links.map((a) => document.querySelector(a.dataset.guide));
   if (!links.length || targets.some((t) => !t)) return;
 
+  // On a narrow screen: one button with the current section's name that opens the list of sections.
+  const box = document.querySelector('.guide-mobile');
+  const toggle = box && box.querySelector('.guide-toggle');
+  const menu = box && box.querySelector('.guide-menu');
+  const now = box && box.querySelector('.guide-now');
+  const menuLinks = box ? Array.from(box.querySelectorAll('.guide-menu-link')) : [];
+
+  const setOpen = (open) => {
+    if (!toggle) return;
+    toggle.setAttribute('aria-expanded', String(open));
+    menu.hidden = !open;
+  };
+
+  if (toggle) {
+    toggle.addEventListener('click', () => setOpen(menu.hidden));
+    menuLinks.forEach((a) => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('click', (e) => {
+      if (!box.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
+
   let current = -1;
 
   const pick = () => {
@@ -29,6 +56,11 @@
       else a.removeAttribute('aria-current');
       items[k].classList.toggle('is-passed', k <= i);
     });
+    menuLinks.forEach((a, k) => {
+      if (k === i) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+    if (now) now.textContent = links[i].querySelector('.guide-label').textContent;
   };
 
   let queued = false;
