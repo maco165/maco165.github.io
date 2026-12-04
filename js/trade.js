@@ -1,4 +1,4 @@
-// AI TRADE section: a hamster "trades" a simulated market.
+// SFOI section: a hamster "trades" a simulated market.
 // Every number here comes from a seeded random walk; nothing is real market data.
 (function () {
   'use strict';

@@ -485,7 +485,7 @@ main {
 }
 
 /*--------------------------------
- AI Trade
+ Sfoi (trade demo)
 ---------------------------------*/
 .trade {
   background: var(--bg-alt);
@@ -1353,6 +1353,30 @@ main {
 /* narrower than this, the guide would sit on the content's right edge */
 @media (max-width: 1279px) {
   .guide {
+    display: none;
+  }
+}
+
+/*--------------------------------
+ Header links on narrow screens: HOME / SFOI / WORKS / CONTACT and GitHub on one row
+---------------------------------*/
+@media (max-width: 720px) {
+  .nav-links {
+    gap: 16px;
+  }
+}
+
+/* the GitHub button keeps only its icon, so the row fits down to 320px */
+@media (max-width: 420px) {
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-button {
+    padding: 10px 12px;
+  }
+
+  .nav-button span {
     display: none;
   }
 }
