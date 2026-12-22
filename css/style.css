@@ -1439,7 +1439,7 @@ main {
 ---------------------------------*/
 .story {
   max-width: 800px;
-  margin: 56px auto 0;
+  margin: 56px 0 0;
 }
 
 .story-title {
