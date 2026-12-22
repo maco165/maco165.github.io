@@ -17,12 +17,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://maco165.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=DotGothic16&amp;display=swap" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <script src="js/trade.js" defer></script>
   <script src="js/guide.js" defer></script>
   <script src="js/game.js" defer></script>
+  <script src="js/story.js" defer></script>
 </head>
 
 <body>
@@ -197,6 +198,37 @@ qiita:   @maco165
             </div>
           </div>
         </section>
+
+        <!-- Pixel story (js/story.js) -->
+        <section class="story" aria-labelledby="story-title">
+          <p class="sfoi-cmd"><span class="prompt">$</span> play sfoi/ant.story</p>
+          <h3 class="story-title" id="story-title">
+            <button class="story-open" type="button" aria-expanded="false" aria-controls="story-frame">
+              <canvas class="story-thumb" width="36" height="30" aria-hidden="true"></canvas>
+              <span class="story-name" lang="en">Sfoi Animation</span>
+              <span class="story-time">0:26</span>
+              <span class="story-mark">
+                <svg class="story-mark-play" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"></path></svg>
+                <svg class="story-mark-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+              </span>
+            </button>
+          </h3>
+          <div class="story-frame" id="story-frame" hidden>
+            <div class="story-stage">
+              <canvas class="story-canvas" role="img"></canvas>
+              <p class="story-say" aria-hidden="true" hidden></p>
+            </div>
+            <div class="story-bar">
+              <button class="story-prev" type="button" aria-label="前のコマ"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+              <button class="story-play" type="button" aria-label="止める"><svg class="story-icon-play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><svg class="story-icon-stop" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg></button>
+              <button class="story-next" type="button" aria-label="次のコマ"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+              <div class="story-dots"></div>
+              <span class="story-count"></span>
+            </div>
+          </div>
+          <p class="story-status" aria-live="polite"></p>
+        </section>
+        <!-- /Pixel story -->
       </div>
     </section>
     <!-- /Sfoi -->
