@@ -28,21 +28,6 @@ Rust Analysis の GitHub には、生成したページだけを置いていま�
 - GitHub: [maco165](https://github.com/maco165)
 - Qiita: [@maco165](https://qiita.com/maco165)
 
-## このリポジトリについて
-
-GitHub Pages で配信する静的サイトです。ビルドの工程はありません。
-
-| ファイル | 役割 |
-|---|---|
-| `index.html` | 1 ページのサイト本体 (HOME / SFOI / WORKS / CONTACT) |
-| `css/style.css` | 見た目のすべて |
-| `js/trade.js` | SFOI の節で、ハムスターがデモの相場を売買するアニメーション。数字はページ内の乱数で、実際の相場とはつながっていない |
-| `js/game.js` | トップのハムスターを押すと遊べるミニゲーム。ローソク足を跳び越えて、ひまわりの種を集める |
-| `js/guide.js` | 右側の節のガイド。今いる節を光らせる。幅 1280px 以上でだけ出す |
-| `images/` | ファビコン、OGP 画像、ハムスター Sfoi Æ A-12 の写真と LINE スタンプ |
-
-フォントは Google Fonts (JetBrains Mono / Space Grotesk / Noto Sans JP)、アイコンはインライン SVG です。
-
 ## License
 
 [MIT](LICENSE)
