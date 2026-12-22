@@ -3,7 +3,7 @@
 [![Site](https://img.shields.io/badge/site-maco165.github.io-7CE38B?style=flat-square)](https://maco165.github.io/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-55607A?style=flat-square)](LICENSE)
 
-都内の SIer に勤めるエンジニア、maco165 のポートフォリオサイトです。個人では AI を活用した開発をしています。
+都内の SIer に勤めるエンジニア、maco165 のポートフォリオサイトです。最近はAI駆動での開発がメインになっています。
 
 **https://maco165.github.io/**
 
@@ -14,7 +14,7 @@
 | 作品 | 内容 | 技術 | GitHub |
 |---|---|---|:---:|
 | <img src="https://maco165.github.io/kcna-dojo/favicon.svg" width="16" height="16" alt=""> [**クラネイ**](https://maco165.github.io/kcna-dojo/) | Kubernetes の入門資格 KCNA-JP の学習サイト。コマンドと YAML の穴埋めを 8 週に分けて解く | React / Vite / Astryx | <a href="https://github.com/maco165/kcna-dojo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
-| <img src="https://maco165.github.io/english-vocab-app/favicon.svg" width="16" height="16" alt=""> [**英単語道場**](https://maco165.github.io/english-vocab-app/) | 4 択の英単語アプリ。正解するほど、次の出題まで間が空く | React / Vite | <a href="https://github.com/maco165/english-vocab-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
+| <img src="https://maco165.github.io/english-vocab-app/favicon.svg" width="16" height="16" alt=""> [**Engle 英単語**](https://maco165.github.io/english-vocab-app/) | 4 択の英単語アプリ。正解するほど、次の出題まで間が空く | React / Vite | <a href="https://github.com/maco165/english-vocab-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
 | [**Forex Alert Bot for Discord**](https://github.com/maco165/ForexAlertBot-discord.py) | 為替の急変動と市場のクローズを、チャート付きで Discord に通知する | Python / discord.py / OANDA API | <a href="https://github.com/maco165/ForexAlertBot-discord.py"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
 | <img src="https://maco165.github.io/rust-patch-notes/assets/favicon.svg" width="16" height="16" alt=""> [**Rust Analysis**](https://maco165.github.io/rust-patch-notes/) | 2015 年からの変更点を日本語で整理した、ゲーム Rust の非公式サイト | Python / HTML / CSS / Claude | <a href="https://github.com/maco165/rust-patch-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
 | <img src="https://maco165.github.io/gantlo/favicon.svg" width="16" height="16" alt=""> [**gantlo**](https://maco165.github.io/gantlo/) | API と HTTP、テスト設計を、問題を解いて学ぶ | React / Vite / Astryx | <a href="https://github.com/maco165/gantlo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" alt="GitHub"></picture></a> |
