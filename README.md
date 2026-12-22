@@ -3,7 +3,7 @@
 [![Site](https://img.shields.io/badge/site-maco165.github.io-7CE38B?style=flat-square)](https://maco165.github.io/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-55607A?style=flat-square)](LICENSE)
 
-都内の SIer に勤めるエンジニア、maco165 のポートフォリオサイトです。個人では AI を活用した開発をしています。
+都内の SIer に勤めるエンジニア、maco165 のポートフォリオサイトです。最近はAI駆動での開発がメインになっています。
 
 **https://maco165.github.io/**
 
