@@ -890,6 +890,8 @@ main {
 .art-forex { background: #0D1017; }
 .art-rust { background: #15181A; }
 .art-gantlo { background: #101314; }
+.art-bonacci { background: #2340B8; }
+.art-drops { background: #15181A; }
 
 .art-cmd {
   display: flex;
@@ -935,6 +937,13 @@ main {
 
 .art-up { color: #26A69A; }
 .art-ok { color: #B3C79A; }
+.art-next { display: inline-block; color: #FFB4A3; }
+
+.art-caret {
+  width: 9px;
+  height: 18px;
+  background: var(--accent);
+}
 
 .card-body {
   flex-grow: 1;
@@ -1110,6 +1119,30 @@ main {
   font-size: 24px;
 }
 
+/* 予定: まだ無い作品。リンクが無いので、押せる見た目にしない */
+.card-planned {
+  border-style: dashed;
+  background: transparent;
+}
+
+.card-planned:hover {
+  border-color: var(--line-2);
+  transform: none;
+}
+
+.card-planned .card-art {
+  border-bottom-style: dashed;
+}
+
+.card-planned .art-cmd,
+.card-planned .card-title {
+  color: var(--text-2);
+}
+
+.card-planned .tags {
+  margin-top: auto;
+}
+
 /* 絵の動き。動きを減らす設定のときは止まった完成形を見せる */
 @media (prefers-reduced-motion: no-preference) {
   .art-draw,
@@ -1201,12 +1234,20 @@ main {
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .card-planned {
+    grid-column: span 2;
+  }
 }
 
 /* スマホ: 1 列。代表作も縦にして、絵を上に置く */
 @media (max-width: 640px) {
   .cards {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card-planned {
+    grid-column: auto;
   }
 
   .card-featured {
